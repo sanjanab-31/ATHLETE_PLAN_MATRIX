@@ -1,0 +1,48 @@
+body { background: #f8fafc; }
+.card-title { font-weight: 600; }
+#resultArea table { width: 100%; }
+#reportArea { max-height: 300px; overflow: auto; }
+
+/* Sticky input form at the top of the page. Adjust top to match navbar height if needed */
+.sticky-form { 
+	position: sticky;
+	top: 70px; /* space below navbar; adjust if your navbar height changes */
+	z-index: 1020;
+	background: #f8fafc; /* match body so it looks seamless */
+	padding-top: 10px;
+	padding-bottom: 10px;
+	margin-bottom: 10px;
+}
+
+/* Result container should take remaining viewport and scroll internally */
+.result-container {
+	/* Allow the card to grow with its content up to a sensible maximum.
+		 When content is taller than the viewport-based max, enable internal scrolling.
+	*/
+	max-height: calc(100vh - 200px); /* allows card to expand naturally; tweak if needed */
+	overflow-y: auto;
+}
+
+/* Make input controls flow more compact on larger screens */
+@media (min-width: 768px) {
+	/* On tablet+ and desktop, show two inputs per row (50% each) for readability */
+	#inputForm .row > .col-sm-6 {
+		flex: 0 0 50%;
+		max-width: 50%;
+	}
+}
+
+/* Compact form controls: slightly smaller padding and font for denser layout */
+.form-control, .form-select {
+	padding: 0.35rem 0.5rem;
+	font-size: 0.92rem;
+}
+.form-control.form-control-sm, .form-select.form-select-sm {
+	padding: 0.25rem 0.4rem;
+	font-size: 0.86rem;
+}
+
+/* Top-row tweaks: make sure the three fields line up compactly */
+.top-row .form-label { margin-bottom: 0.25rem; }
+.top-row .form-control, .top-row .form-select { height: 36px; }
+.top-row { gap: 0.5rem; }

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personalized Training Plan Recommender</title>
+    <!-- Bootstrap CDN for quick styling -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Training Plan Recommender</a>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- Sticky full-width input area: stays visible while the results below scroll -->
+      <div class="row">
+        <div class="col-12">
+          <div class="sticky-form">
+            <div class="card mb-0">
+              <div class="card-body">
+                <h5 class="card-title">Input Parameters</h5>
+                <form id="inputForm">
+                  <!-- Athlete ID, Age and Gender on a single row -->
+                  <div class="row top-row gx-2 align-items-end mb-2">
+                    <div class="col-4">
+                      <label class="form-label">Athlete ID</label>
+                      <input class="form-control form-control-sm" id="athlete_id" value="A0001" />
+                    </div>
+                    <div class="col-4">
+                      <label class="form-label">Age</label>
+                      <input type="number" id="age" class="form-control form-control-sm" value="25" />
+                    </div>
+                    <div class="col-4">
+                      <label class="form-label">Gender</label>
+                      <select id="gender" class="form-select form-select-sm"><option>Male</option><option>Female</option><option>Other</option></select>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Sport</label>
+                      <select id="sport" class="form-select ">
+                        <option>Running</option>
+                        <option>Cycling</option>
+                        <option>Swimming</option>
+                        <option>Soccer</option>
+                        <option>Basketball</option>
+                        <option>Weightlifting</option>
+                        <option>Triathlon</option>
+                        <option>Crossfit</option>
+                        <option>Tennis</option>
+                        <option>Rowing</option>
+                      </select>
+                    </div>
+
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Fitness level</label>
+                      <select id="fitness_level" class="form-select"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Injury</label>
+                      <select id="injury" class="form-select"><option>None</option><option>Knee</option><option>Shoulder</option><option>Back</option><option>Ankle</option></select>
+                    </div>
+
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Goal</label>
+                      <select id="goal" class="form-select ">
+                        <option>Improve Endurance</option>
+                        <option>Increase Strength</option>
+                        <option>Improve Speed</option>
+                        <option>Weight Loss</option>
+                        <option>Rehab / Return to Play</option>
+                        <option>Maintain Fitness</option>
+                        <option>Improve Flexibility</option>
+                        <option>Skill Development</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Weekly hours</label>
+                      <input type="number" id="weekly_hours" class="form-control" value="5" />
+                    </div>
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Available days</label>
+                      <input type="number" id="available_days" class="form-control" value="5" />
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Preferred start hour</label>
+                      <input type="number" id="preferred_start_hour" class="form-control" min="0" max="23" value="6" />
+                      <small class="text-muted">Enter hour in 24h format (e.g. 6 = 6:00 AM, 18 = 6:00 PM)</small>
+                    </div>
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Session duration (hours)</label>
+                      <input type="number" step="0.5" id="daily_session_hours" class="form-control" value="1" />
+                      <small class="text-muted">Enter hours per session (e.g. 1 = 60 minutes)</small>
+                    </div>
+                  </div>
+                  <div class="row mt-2">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Equipment available</label>
+                      <select id="equipment_available" class="form-select form-select-sm">
+                        <option>None</option>
+                        <option>Dumbbells</option>
+                        <option>Barbell</option>
+                        <option>Treadmill</option>
+                        <option>Kettlebell</option>
+                        <option>Bodyweight</option>
+                        <option>Resistance Bands</option>
+                        <option>Machine</option>
+                      </select>
+                      <small class="text-muted">Choose primary equipment available (optional)</small>
+                    </div>
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Recent weekly training (hours)</label>
+                      <input type="number" step="0.5" id="recent_weekly_hours" class="form-control" placeholder="e.g., 4" />
+                      <small class="text-muted">If provided, overrides weekly hours for matching</small>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Preferred workout styles</label>
+                      <select id="preferred_styles" class="form-select form-select-sm">
+                        <option>Intervals</option>
+                        <option>Strength</option>
+                        <option>Steady-State</option>
+                        <option>HIIT</option>
+                        <option>Plyometrics</option>
+                        <option>Mobility</option>
+                        <option>Endurance</option>
+                        <option>Speed</option>
+                      </select>
+                      <small class="text-muted">Choose preferred style to bias recommendations</small>
+                    </div>
+                    <div class="col-sm-3 mb-2">
+                      <label class="form-label">Injury severity</label>
+                      <select id="injury_severity" class="form-select"><option>None</option><option>Mild</option><option>Moderate</option><option>Severe</option></select>
+                      <small class="text-muted">Helps enforce stricter safety rules</small>
+                    </div>
+                    <div class="col-sm-3 mb-2">
+                      <label class="form-label">Avg sleep hours</label>
+                      <input type="number" step="0.5" id="sleep_hours" class="form-control" value="7" />
+                      <small class="text-muted">Used to moderate intensity suggestions</small>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Height (cm)</label>
+                      <input type="number" id="height" class="form-control form-control-sm" value="175" />
+                    </div>
+                    <div class="col-sm-6 mb-2">
+                      <label class="form-label">Weight (kg)</label>
+                      <input type="number" id="weight" class="form-control form-control-sm" value="70" />
+                    </div>
+                  </div>
+
+                  <div class="d-grid gap-2 mt-2">
+                    <button id="submitBtn" type="button" class="btn btn-primary">Generate Weekly Plan</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results area: scrolls independently, stays below the sticky inputs -->
+      <div class="row mt-3">
+        <div class="col-12">
+          <div class="card">
+            <div class="card-body result-container">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="card-title mb-0">Recommended Weekly Plan</h5>
+                <div>
+                  <button id="refreshReport" class="btn btn-outline-secondary btn-sm me-2">Load Report</button>
+                  <button id="downloadCsv" class="btn btn-success" disabled>Download Plan CSV</button>
+                </div>
+              </div>
+              <div id="resultArea"></div>
+              <div class="mt-3">
+                <h6 class="card-subtitle">Evaluation Report</h6>
+                <div id="reportArea" class="mt-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

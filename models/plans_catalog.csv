@@ -1,0 +1,556 @@
+plan_id,sport,title,duration_min,intensity,focus,text
+P0001,100m Sprint,100m Sprint Plan 1,30,Low,Agility,100m Sprint Agility Low
+P0002,100m Sprint,100m Sprint Plan 2,45,Low,Strength,100m Sprint Strength Low
+P0003,100m Sprint,100m Sprint Plan 3,30,High,Skill Drills,100m Sprint Skill Drills High
+P0004,100m Sprint,100m Sprint Plan 4,30,High,Flexibility,100m Sprint Flexibility High
+P0005,100m Sprint,100m Sprint Plan 5,30,Low,Cardio,100m Sprint Cardio Low
+P0006,100m Sprint,100m Sprint Plan 6,45,Low,Skill Drills,100m Sprint Skill Drills Low
+P0007,100m Sprint,100m Sprint Plan 7,90,Low,Skill Drills,100m Sprint Skill Drills Low
+P0008,100m Sprint,100m Sprint Plan 8,45,High,Skill Drills,100m Sprint Skill Drills High
+P0009,100m Sprint,100m Sprint Plan 9,75,Low,Flexibility,100m Sprint Flexibility Low
+P0010,100m Sprint,100m Sprint Plan 10,90,Moderate,Cardio,100m Sprint Cardio Moderate
+P0011,100m Sprint,100m Sprint Plan 11,45,High,Flexibility,100m Sprint Flexibility High
+P0012,100m Sprint,100m Sprint Plan 12,60,Moderate,Strength,100m Sprint Strength Moderate
+P0013,100m Sprint,100m Sprint Plan 13,45,Moderate,Cardio,100m Sprint Cardio Moderate
+P0014,100m Sprint,100m Sprint Plan 14,30,Moderate,Cardio,100m Sprint Cardio Moderate
+P0015,100m Sprint,100m Sprint Plan 15,60,Moderate,Skill Drills,100m Sprint Skill Drills Moderate
+P0016,Wrestling,Wrestling Plan 1,60,Low,Flexibility,Wrestling Flexibility Low
+P0017,Wrestling,Wrestling Plan 2,90,Low,Flexibility,Wrestling Flexibility Low
+P0018,Wrestling,Wrestling Plan 3,30,High,Agility,Wrestling Agility High
+P0019,Wrestling,Wrestling Plan 4,90,Moderate,Skill Drills,Wrestling Skill Drills Moderate
+P0020,Wrestling,Wrestling Plan 5,45,High,Cardio,Wrestling Cardio High
+P0021,Wrestling,Wrestling Plan 6,30,High,Strength,Wrestling Strength High
+P0022,Wrestling,Wrestling Plan 7,60,Low,Strength,Wrestling Strength Low
+P0023,Wrestling,Wrestling Plan 8,30,Moderate,Agility,Wrestling Agility Moderate
+P0024,Wrestling,Wrestling Plan 9,75,High,Agility,Wrestling Agility High
+P0025,Wrestling,Wrestling Plan 10,45,Moderate,Agility,Wrestling Agility Moderate
+P0026,Wrestling,Wrestling Plan 11,45,High,Agility,Wrestling Agility High
+P0027,Wrestling,Wrestling Plan 12,30,High,Strength,Wrestling Strength High
+P0028,Wrestling,Wrestling Plan 13,90,High,Strength,Wrestling Strength High
+P0029,Wrestling,Wrestling Plan 14,45,Moderate,Flexibility,Wrestling Flexibility Moderate
+P0030,Wrestling,Wrestling Plan 15,60,High,Skill Drills,Wrestling Skill Drills High
+P0031,Rugby,Rugby Plan 1,45,High,Agility,Rugby Agility High
+P0032,Rugby,Rugby Plan 2,30,Low,Cardio,Rugby Cardio Low
+P0033,Rugby,Rugby Plan 3,60,Moderate,Agility,Rugby Agility Moderate
+P0034,Rugby,Rugby Plan 4,30,Low,Skill Drills,Rugby Skill Drills Low
+P0035,Rugby,Rugby Plan 5,60,Low,Flexibility,Rugby Flexibility Low
+P0036,Rugby,Rugby Plan 6,75,High,Flexibility,Rugby Flexibility High
+P0037,Rugby,Rugby Plan 7,45,Moderate,Strength,Rugby Strength Moderate
+P0038,Rugby,Rugby Plan 8,45,High,Skill Drills,Rugby Skill Drills High
+P0039,Rugby,Rugby Plan 9,90,Moderate,Skill Drills,Rugby Skill Drills Moderate
+P0040,Rugby,Rugby Plan 10,75,High,Flexibility,Rugby Flexibility High
+P0041,Rugby,Rugby Plan 11,60,Low,Strength,Rugby Strength Low
+P0042,Rugby,Rugby Plan 12,90,Moderate,Cardio,Rugby Cardio Moderate
+P0043,Rugby,Rugby Plan 13,30,Low,Strength,Rugby Strength Low
+P0044,Rugby,Rugby Plan 14,45,High,Flexibility,Rugby Flexibility High
+P0045,Rugby,Rugby Plan 15,90,Low,Flexibility,Rugby Flexibility Low
+P0046,Pole Vault,Pole Vault Plan 1,75,High,Flexibility,Pole Vault Flexibility High
+P0047,Pole Vault,Pole Vault Plan 2,90,Moderate,Skill Drills,Pole Vault Skill Drills Moderate
+P0048,Pole Vault,Pole Vault Plan 3,30,High,Cardio,Pole Vault Cardio High
+P0049,Pole Vault,Pole Vault Plan 4,90,Moderate,Agility,Pole Vault Agility Moderate
+P0050,Pole Vault,Pole Vault Plan 5,30,Moderate,Flexibility,Pole Vault Flexibility Moderate
+P0051,Pole Vault,Pole Vault Plan 6,45,Moderate,Cardio,Pole Vault Cardio Moderate
+P0052,Pole Vault,Pole Vault Plan 7,60,High,Strength,Pole Vault Strength High
+P0053,Pole Vault,Pole Vault Plan 8,90,Low,Agility,Pole Vault Agility Low
+P0054,Pole Vault,Pole Vault Plan 9,90,High,Strength,Pole Vault Strength High
+P0055,Pole Vault,Pole Vault Plan 10,45,Moderate,Strength,Pole Vault Strength Moderate
+P0056,Pole Vault,Pole Vault Plan 11,90,High,Cardio,Pole Vault Cardio High
+P0057,Pole Vault,Pole Vault Plan 12,90,Moderate,Flexibility,Pole Vault Flexibility Moderate
+P0058,Pole Vault,Pole Vault Plan 13,30,Low,Agility,Pole Vault Agility Low
+P0059,Pole Vault,Pole Vault Plan 14,60,Low,Cardio,Pole Vault Cardio Low
+P0060,Pole Vault,Pole Vault Plan 15,45,High,Cardio,Pole Vault Cardio High
+P0061,Badminton,Badminton Plan 1,30,High,Flexibility,Badminton Flexibility High
+P0062,Badminton,Badminton Plan 2,30,High,Strength,Badminton Strength High
+P0063,Badminton,Badminton Plan 3,45,High,Flexibility,Badminton Flexibility High
+P0064,Badminton,Badminton Plan 4,90,Low,Agility,Badminton Agility Low
+P0065,Badminton,Badminton Plan 5,90,High,Flexibility,Badminton Flexibility High
+P0066,Badminton,Badminton Plan 6,45,High,Strength,Badminton Strength High
+P0067,Badminton,Badminton Plan 7,60,Moderate,Agility,Badminton Agility Moderate
+P0068,Badminton,Badminton Plan 8,75,High,Flexibility,Badminton Flexibility High
+P0069,Badminton,Badminton Plan 9,30,Low,Strength,Badminton Strength Low
+P0070,Badminton,Badminton Plan 10,30,Moderate,Cardio,Badminton Cardio Moderate
+P0071,Badminton,Badminton Plan 11,90,High,Strength,Badminton Strength High
+P0072,Badminton,Badminton Plan 12,90,Low,Cardio,Badminton Cardio Low
+P0073,Badminton,Badminton Plan 13,30,High,Cardio,Badminton Cardio High
+P0074,Badminton,Badminton Plan 14,45,Low,Cardio,Badminton Cardio Low
+P0075,Badminton,Badminton Plan 15,60,Low,Skill Drills,Badminton Skill Drills Low
+P0076,Long Jump,Long Jump Plan 1,45,Moderate,Flexibility,Long Jump Flexibility Moderate
+P0077,Long Jump,Long Jump Plan 2,45,High,Strength,Long Jump Strength High
+P0078,Long Jump,Long Jump Plan 3,90,High,Flexibility,Long Jump Flexibility High
+P0079,Long Jump,Long Jump Plan 4,45,Moderate,Flexibility,Long Jump Flexibility Moderate
+P0080,Long Jump,Long Jump Plan 5,45,Low,Cardio,Long Jump Cardio Low
+P0081,Long Jump,Long Jump Plan 6,75,Moderate,Flexibility,Long Jump Flexibility Moderate
+P0082,Long Jump,Long Jump Plan 7,75,Moderate,Cardio,Long Jump Cardio Moderate
+P0083,Long Jump,Long Jump Plan 8,30,Low,Flexibility,Long Jump Flexibility Low
+P0084,Long Jump,Long Jump Plan 9,60,Low,Strength,Long Jump Strength Low
+P0085,Long Jump,Long Jump Plan 10,45,Low,Skill Drills,Long Jump Skill Drills Low
+P0086,Long Jump,Long Jump Plan 11,75,Low,Flexibility,Long Jump Flexibility Low
+P0087,Long Jump,Long Jump Plan 12,45,Moderate,Flexibility,Long Jump Flexibility Moderate
+P0088,Long Jump,Long Jump Plan 13,45,Low,Flexibility,Long Jump Flexibility Low
+P0089,Long Jump,Long Jump Plan 14,90,Low,Cardio,Long Jump Cardio Low
+P0090,Long Jump,Long Jump Plan 15,90,Low,Cardio,Long Jump Cardio Low
+P0091,Basketball,Basketball Plan 1,45,Low,Flexibility,Basketball Flexibility Low
+P0092,Basketball,Basketball Plan 2,75,Moderate,Strength,Basketball Strength Moderate
+P0093,Basketball,Basketball Plan 3,75,Low,Strength,Basketball Strength Low
+P0094,Basketball,Basketball Plan 4,75,Low,Flexibility,Basketball Flexibility Low
+P0095,Basketball,Basketball Plan 5,60,Moderate,Agility,Basketball Agility Moderate
+P0096,Basketball,Basketball Plan 6,75,High,Skill Drills,Basketball Skill Drills High
+P0097,Basketball,Basketball Plan 7,75,Low,Strength,Basketball Strength Low
+P0098,Basketball,Basketball Plan 8,60,Low,Cardio,Basketball Cardio Low
+P0099,Basketball,Basketball Plan 9,90,High,Skill Drills,Basketball Skill Drills High
+P0100,Basketball,Basketball Plan 10,30,High,Agility,Basketball Agility High
+P0101,Basketball,Basketball Plan 11,30,Low,Skill Drills,Basketball Skill Drills Low
+P0102,Basketball,Basketball Plan 12,75,High,Skill Drills,Basketball Skill Drills High
+P0103,Basketball,Basketball Plan 13,45,Low,Skill Drills,Basketball Skill Drills Low
+P0104,Basketball,Basketball Plan 14,30,Low,Cardio,Basketball Cardio Low
+P0105,Basketball,Basketball Plan 15,90,Low,Strength,Basketball Strength Low
+P0106,Skating,Skating Plan 1,75,Low,Skill Drills,Skating Skill Drills Low
+P0107,Skating,Skating Plan 2,45,High,Skill Drills,Skating Skill Drills High
+P0108,Skating,Skating Plan 3,30,High,Cardio,Skating Cardio High
+P0109,Skating,Skating Plan 4,75,High,Skill Drills,Skating Skill Drills High
+P0110,Skating,Skating Plan 5,90,High,Agility,Skating Agility High
+P0111,Skating,Skating Plan 6,60,Low,Agility,Skating Agility Low
+P0112,Skating,Skating Plan 7,45,Moderate,Flexibility,Skating Flexibility Moderate
+P0113,Skating,Skating Plan 8,45,High,Agility,Skating Agility High
+P0114,Skating,Skating Plan 9,75,Moderate,Cardio,Skating Cardio Moderate
+P0115,Skating,Skating Plan 10,30,Moderate,Skill Drills,Skating Skill Drills Moderate
+P0116,Skating,Skating Plan 11,90,Low,Cardio,Skating Cardio Low
+P0117,Skating,Skating Plan 12,90,Low,Skill Drills,Skating Skill Drills Low
+P0118,Skating,Skating Plan 13,60,Low,Agility,Skating Agility Low
+P0119,Skating,Skating Plan 14,30,Low,Agility,Skating Agility Low
+P0120,Skating,Skating Plan 15,60,Low,Flexibility,Skating Flexibility Low
+P0121,Shooting,Shooting Plan 1,90,High,Agility,Shooting Agility High
+P0122,Shooting,Shooting Plan 2,90,High,Skill Drills,Shooting Skill Drills High
+P0123,Shooting,Shooting Plan 3,30,High,Skill Drills,Shooting Skill Drills High
+P0124,Shooting,Shooting Plan 4,60,High,Cardio,Shooting Cardio High
+P0125,Shooting,Shooting Plan 5,45,Moderate,Cardio,Shooting Cardio Moderate
+P0126,Shooting,Shooting Plan 6,30,High,Skill Drills,Shooting Skill Drills High
+P0127,Shooting,Shooting Plan 7,45,Moderate,Agility,Shooting Agility Moderate
+P0128,Shooting,Shooting Plan 8,90,Low,Agility,Shooting Agility Low
+P0129,Shooting,Shooting Plan 9,45,High,Agility,Shooting Agility High
+P0130,Shooting,Shooting Plan 10,90,Moderate,Agility,Shooting Agility Moderate
+P0131,Shooting,Shooting Plan 11,30,Low,Flexibility,Shooting Flexibility Low
+P0132,Shooting,Shooting Plan 12,60,Low,Cardio,Shooting Cardio Low
+P0133,Shooting,Shooting Plan 13,60,Low,Agility,Shooting Agility Low
+P0134,Shooting,Shooting Plan 14,45,High,Flexibility,Shooting Flexibility High
+P0135,Shooting,Shooting Plan 15,90,High,Flexibility,Shooting Flexibility High
+P0136,Discus Throw,Discus Throw Plan 1,90,Low,Cardio,Discus Throw Cardio Low
+P0137,Discus Throw,Discus Throw Plan 2,30,High,Strength,Discus Throw Strength High
+P0138,Discus Throw,Discus Throw Plan 3,90,Low,Agility,Discus Throw Agility Low
+P0139,Discus Throw,Discus Throw Plan 4,90,High,Strength,Discus Throw Strength High
+P0140,Discus Throw,Discus Throw Plan 5,75,Low,Cardio,Discus Throw Cardio Low
+P0141,Discus Throw,Discus Throw Plan 6,60,Moderate,Cardio,Discus Throw Cardio Moderate
+P0142,Discus Throw,Discus Throw Plan 7,60,Low,Strength,Discus Throw Strength Low
+P0143,Discus Throw,Discus Throw Plan 8,30,Moderate,Skill Drills,Discus Throw Skill Drills Moderate
+P0144,Discus Throw,Discus Throw Plan 9,75,High,Strength,Discus Throw Strength High
+P0145,Discus Throw,Discus Throw Plan 10,45,Low,Strength,Discus Throw Strength Low
+P0146,Discus Throw,Discus Throw Plan 11,75,Low,Strength,Discus Throw Strength Low
+P0147,Discus Throw,Discus Throw Plan 12,60,Moderate,Strength,Discus Throw Strength Moderate
+P0148,Discus Throw,Discus Throw Plan 13,60,Low,Cardio,Discus Throw Cardio Low
+P0149,Discus Throw,Discus Throw Plan 14,75,Low,Flexibility,Discus Throw Flexibility Low
+P0150,Discus Throw,Discus Throw Plan 15,45,Low,Flexibility,Discus Throw Flexibility Low
+P0151,Cricket,Cricket Plan 1,60,Moderate,Strength,Cricket Strength Moderate
+P0152,Cricket,Cricket Plan 2,45,Low,Strength,Cricket Strength Low
+P0153,Cricket,Cricket Plan 3,75,Moderate,Agility,Cricket Agility Moderate
+P0154,Cricket,Cricket Plan 4,30,Moderate,Agility,Cricket Agility Moderate
+P0155,Cricket,Cricket Plan 5,90,Moderate,Skill Drills,Cricket Skill Drills Moderate
+P0156,Cricket,Cricket Plan 6,60,Low,Cardio,Cricket Cardio Low
+P0157,Cricket,Cricket Plan 7,60,Low,Skill Drills,Cricket Skill Drills Low
+P0158,Cricket,Cricket Plan 8,60,Low,Cardio,Cricket Cardio Low
+P0159,Cricket,Cricket Plan 9,90,Moderate,Agility,Cricket Agility Moderate
+P0160,Cricket,Cricket Plan 10,60,Moderate,Skill Drills,Cricket Skill Drills Moderate
+P0161,Cricket,Cricket Plan 11,90,Low,Flexibility,Cricket Flexibility Low
+P0162,Cricket,Cricket Plan 12,90,Low,Agility,Cricket Agility Low
+P0163,Cricket,Cricket Plan 13,30,High,Flexibility,Cricket Flexibility High
+P0164,Cricket,Cricket Plan 14,30,High,Skill Drills,Cricket Skill Drills High
+P0165,Cricket,Cricket Plan 15,45,Moderate,Flexibility,Cricket Flexibility Moderate
+P0166,Gymnastics,Gymnastics Plan 1,30,High,Agility,Gymnastics Agility High
+P0167,Gymnastics,Gymnastics Plan 2,90,Moderate,Cardio,Gymnastics Cardio Moderate
+P0168,Gymnastics,Gymnastics Plan 3,60,High,Agility,Gymnastics Agility High
+P0169,Gymnastics,Gymnastics Plan 4,75,Moderate,Flexibility,Gymnastics Flexibility Moderate
+P0170,Gymnastics,Gymnastics Plan 5,60,High,Strength,Gymnastics Strength High
+P0171,Gymnastics,Gymnastics Plan 6,45,Moderate,Flexibility,Gymnastics Flexibility Moderate
+P0172,Gymnastics,Gymnastics Plan 7,45,High,Skill Drills,Gymnastics Skill Drills High
+P0173,Gymnastics,Gymnastics Plan 8,60,Moderate,Skill Drills,Gymnastics Skill Drills Moderate
+P0174,Gymnastics,Gymnastics Plan 9,30,Moderate,Agility,Gymnastics Agility Moderate
+P0175,Gymnastics,Gymnastics Plan 10,45,Moderate,Skill Drills,Gymnastics Skill Drills Moderate
+P0176,Gymnastics,Gymnastics Plan 11,90,High,Agility,Gymnastics Agility High
+P0177,Gymnastics,Gymnastics Plan 12,75,Moderate,Flexibility,Gymnastics Flexibility Moderate
+P0178,Gymnastics,Gymnastics Plan 13,45,High,Flexibility,Gymnastics Flexibility High
+P0179,Gymnastics,Gymnastics Plan 14,45,High,Cardio,Gymnastics Cardio High
+P0180,Gymnastics,Gymnastics Plan 15,60,High,Skill Drills,Gymnastics Skill Drills High
+P0181,Tennis,Tennis Plan 1,60,Low,Strength,Tennis Strength Low
+P0182,Tennis,Tennis Plan 2,60,Low,Strength,Tennis Strength Low
+P0183,Tennis,Tennis Plan 3,45,Low,Cardio,Tennis Cardio Low
+P0184,Tennis,Tennis Plan 4,45,Moderate,Skill Drills,Tennis Skill Drills Moderate
+P0185,Tennis,Tennis Plan 5,30,Moderate,Flexibility,Tennis Flexibility Moderate
+P0186,Tennis,Tennis Plan 6,90,Low,Flexibility,Tennis Flexibility Low
+P0187,Tennis,Tennis Plan 7,75,Moderate,Strength,Tennis Strength Moderate
+P0188,Tennis,Tennis Plan 8,45,High,Cardio,Tennis Cardio High
+P0189,Tennis,Tennis Plan 9,30,Moderate,Strength,Tennis Strength Moderate
+P0190,Tennis,Tennis Plan 10,45,High,Skill Drills,Tennis Skill Drills High
+P0191,Tennis,Tennis Plan 11,75,Low,Skill Drills,Tennis Skill Drills Low
+P0192,Tennis,Tennis Plan 12,45,Low,Flexibility,Tennis Flexibility Low
+P0193,Tennis,Tennis Plan 13,45,Moderate,Skill Drills,Tennis Skill Drills Moderate
+P0194,Tennis,Tennis Plan 14,90,High,Agility,Tennis Agility High
+P0195,Tennis,Tennis Plan 15,75,High,Skill Drills,Tennis Skill Drills High
+P0196,Table Tennis,Table Tennis Plan 1,75,High,Flexibility,Table Tennis Flexibility High
+P0197,Table Tennis,Table Tennis Plan 2,45,High,Flexibility,Table Tennis Flexibility High
+P0198,Table Tennis,Table Tennis Plan 3,75,Moderate,Strength,Table Tennis Strength Moderate
+P0199,Table Tennis,Table Tennis Plan 4,60,High,Flexibility,Table Tennis Flexibility High
+P0200,Table Tennis,Table Tennis Plan 5,45,Moderate,Flexibility,Table Tennis Flexibility Moderate
+P0201,Table Tennis,Table Tennis Plan 6,30,High,Agility,Table Tennis Agility High
+P0202,Table Tennis,Table Tennis Plan 7,45,Moderate,Agility,Table Tennis Agility Moderate
+P0203,Table Tennis,Table Tennis Plan 8,60,High,Cardio,Table Tennis Cardio High
+P0204,Table Tennis,Table Tennis Plan 9,45,Low,Strength,Table Tennis Strength Low
+P0205,Table Tennis,Table Tennis Plan 10,75,High,Strength,Table Tennis Strength High
+P0206,Table Tennis,Table Tennis Plan 11,45,Low,Flexibility,Table Tennis Flexibility Low
+P0207,Table Tennis,Table Tennis Plan 12,75,Moderate,Skill Drills,Table Tennis Skill Drills Moderate
+P0208,Table Tennis,Table Tennis Plan 13,75,Moderate,Cardio,Table Tennis Cardio Moderate
+P0209,Table Tennis,Table Tennis Plan 14,45,Moderate,Flexibility,Table Tennis Flexibility Moderate
+P0210,Table Tennis,Table Tennis Plan 15,90,High,Cardio,Table Tennis Cardio High
+P0211,Baseball,Baseball Plan 1,90,Moderate,Flexibility,Baseball Flexibility Moderate
+P0212,Baseball,Baseball Plan 2,30,Moderate,Agility,Baseball Agility Moderate
+P0213,Baseball,Baseball Plan 3,75,Moderate,Skill Drills,Baseball Skill Drills Moderate
+P0214,Baseball,Baseball Plan 4,90,High,Strength,Baseball Strength High
+P0215,Baseball,Baseball Plan 5,75,Low,Agility,Baseball Agility Low
+P0216,Baseball,Baseball Plan 6,75,Moderate,Cardio,Baseball Cardio Moderate
+P0217,Baseball,Baseball Plan 7,75,Moderate,Flexibility,Baseball Flexibility Moderate
+P0218,Baseball,Baseball Plan 8,45,Moderate,Strength,Baseball Strength Moderate
+P0219,Baseball,Baseball Plan 9,90,High,Cardio,Baseball Cardio High
+P0220,Baseball,Baseball Plan 10,75,High,Skill Drills,Baseball Skill Drills High
+P0221,Baseball,Baseball Plan 11,30,Low,Flexibility,Baseball Flexibility Low
+P0222,Baseball,Baseball Plan 12,45,Moderate,Strength,Baseball Strength Moderate
+P0223,Baseball,Baseball Plan 13,30,Moderate,Flexibility,Baseball Flexibility Moderate
+P0224,Baseball,Baseball Plan 14,60,Low,Flexibility,Baseball Flexibility Low
+P0225,Baseball,Baseball Plan 15,60,Moderate,Flexibility,Baseball Flexibility Moderate
+P0226,Football,Football Plan 1,60,Moderate,Agility,Football Agility Moderate
+P0227,Football,Football Plan 2,30,Moderate,Cardio,Football Cardio Moderate
+P0228,Football,Football Plan 3,90,Low,Agility,Football Agility Low
+P0229,Football,Football Plan 4,45,High,Cardio,Football Cardio High
+P0230,Football,Football Plan 5,30,Low,Strength,Football Strength Low
+P0231,Football,Football Plan 6,45,Low,Skill Drills,Football Skill Drills Low
+P0232,Football,Football Plan 7,45,Low,Strength,Football Strength Low
+P0233,Football,Football Plan 8,75,High,Cardio,Football Cardio High
+P0234,Football,Football Plan 9,90,Low,Flexibility,Football Flexibility Low
+P0235,Football,Football Plan 10,60,Moderate,Strength,Football Strength Moderate
+P0236,Football,Football Plan 11,90,High,Cardio,Football Cardio High
+P0237,Football,Football Plan 12,45,Moderate,Cardio,Football Cardio Moderate
+P0238,Football,Football Plan 13,90,Low,Agility,Football Agility Low
+P0239,Football,Football Plan 14,90,High,Flexibility,Football Flexibility High
+P0240,Football,Football Plan 15,75,High,Strength,Football Strength High
+P0241,Swimming,Swimming Plan 1,30,High,Strength,Swimming Strength High
+P0242,Swimming,Swimming Plan 2,30,High,Agility,Swimming Agility High
+P0243,Swimming,Swimming Plan 3,90,Low,Skill Drills,Swimming Skill Drills Low
+P0244,Swimming,Swimming Plan 4,30,Moderate,Skill Drills,Swimming Skill Drills Moderate
+P0245,Swimming,Swimming Plan 5,75,High,Agility,Swimming Agility High
+P0246,Swimming,Swimming Plan 6,30,High,Agility,Swimming Agility High
+P0247,Swimming,Swimming Plan 7,30,Moderate,Flexibility,Swimming Flexibility Moderate
+P0248,Swimming,Swimming Plan 8,30,Moderate,Agility,Swimming Agility Moderate
+P0249,Swimming,Swimming Plan 9,75,High,Strength,Swimming Strength High
+P0250,Swimming,Swimming Plan 10,75,Low,Skill Drills,Swimming Skill Drills Low
+P0251,Swimming,Swimming Plan 11,60,High,Skill Drills,Swimming Skill Drills High
+P0252,Swimming,Swimming Plan 12,75,Moderate,Flexibility,Swimming Flexibility Moderate
+P0253,Swimming,Swimming Plan 13,90,Moderate,Agility,Swimming Agility Moderate
+P0254,Swimming,Swimming Plan 14,45,Low,Agility,Swimming Agility Low
+P0255,Swimming,Swimming Plan 15,75,Low,Flexibility,Swimming Flexibility Low
+P0256,Marathon,Marathon Plan 1,90,High,Flexibility,Marathon Flexibility High
+P0257,Marathon,Marathon Plan 2,60,Low,Flexibility,Marathon Flexibility Low
+P0258,Marathon,Marathon Plan 3,60,Low,Flexibility,Marathon Flexibility Low
+P0259,Marathon,Marathon Plan 4,45,Moderate,Agility,Marathon Agility Moderate
+P0260,Marathon,Marathon Plan 5,60,Moderate,Skill Drills,Marathon Skill Drills Moderate
+P0261,Marathon,Marathon Plan 6,60,High,Cardio,Marathon Cardio High
+P0262,Marathon,Marathon Plan 7,90,Low,Cardio,Marathon Cardio Low
+P0263,Marathon,Marathon Plan 8,45,High,Flexibility,Marathon Flexibility High
+P0264,Marathon,Marathon Plan 9,75,High,Strength,Marathon Strength High
+P0265,Marathon,Marathon Plan 10,75,High,Flexibility,Marathon Flexibility High
+P0266,Marathon,Marathon Plan 11,75,Low,Cardio,Marathon Cardio Low
+P0267,Marathon,Marathon Plan 12,60,Low,Flexibility,Marathon Flexibility Low
+P0268,Marathon,Marathon Plan 13,45,Moderate,Skill Drills,Marathon Skill Drills Moderate
+P0269,Marathon,Marathon Plan 14,60,Moderate,Skill Drills,Marathon Skill Drills Moderate
+P0270,Marathon,Marathon Plan 15,90,Moderate,Flexibility,Marathon Flexibility Moderate
+P0271,Boxing,Boxing Plan 1,90,Moderate,Agility,Boxing Agility Moderate
+P0272,Boxing,Boxing Plan 2,75,Moderate,Agility,Boxing Agility Moderate
+P0273,Boxing,Boxing Plan 3,60,Low,Cardio,Boxing Cardio Low
+P0274,Boxing,Boxing Plan 4,45,Moderate,Cardio,Boxing Cardio Moderate
+P0275,Boxing,Boxing Plan 5,90,High,Strength,Boxing Strength High
+P0276,Boxing,Boxing Plan 6,45,Low,Flexibility,Boxing Flexibility Low
+P0277,Boxing,Boxing Plan 7,60,High,Skill Drills,Boxing Skill Drills High
+P0278,Boxing,Boxing Plan 8,90,High,Agility,Boxing Agility High
+P0279,Boxing,Boxing Plan 9,30,Low,Agility,Boxing Agility Low
+P0280,Boxing,Boxing Plan 10,45,Moderate,Strength,Boxing Strength Moderate
+P0281,Boxing,Boxing Plan 11,60,Low,Skill Drills,Boxing Skill Drills Low
+P0282,Boxing,Boxing Plan 12,45,Moderate,Cardio,Boxing Cardio Moderate
+P0283,Boxing,Boxing Plan 13,30,High,Agility,Boxing Agility High
+P0284,Boxing,Boxing Plan 14,45,High,Flexibility,Boxing Flexibility High
+P0285,Boxing,Boxing Plan 15,30,Low,Skill Drills,Boxing Skill Drills Low
+P0286,Fencing,Fencing Plan 1,60,Moderate,Flexibility,Fencing Flexibility Moderate
+P0287,Fencing,Fencing Plan 2,75,Moderate,Strength,Fencing Strength Moderate
+P0288,Fencing,Fencing Plan 3,30,Moderate,Flexibility,Fencing Flexibility Moderate
+P0289,Fencing,Fencing Plan 4,30,Low,Flexibility,Fencing Flexibility Low
+P0290,Fencing,Fencing Plan 5,75,Low,Skill Drills,Fencing Skill Drills Low
+P0291,Fencing,Fencing Plan 6,30,Low,Strength,Fencing Strength Low
+P0292,Fencing,Fencing Plan 7,90,Moderate,Cardio,Fencing Cardio Moderate
+P0293,Fencing,Fencing Plan 8,45,Low,Skill Drills,Fencing Skill Drills Low
+P0294,Fencing,Fencing Plan 9,75,High,Skill Drills,Fencing Skill Drills High
+P0295,Fencing,Fencing Plan 10,90,Low,Skill Drills,Fencing Skill Drills Low
+P0296,Fencing,Fencing Plan 11,75,Moderate,Flexibility,Fencing Flexibility Moderate
+P0297,Fencing,Fencing Plan 12,60,High,Flexibility,Fencing Flexibility High
+P0298,Fencing,Fencing Plan 13,60,High,Skill Drills,Fencing Skill Drills High
+P0299,Fencing,Fencing Plan 14,30,High,Cardio,Fencing Cardio High
+P0300,Fencing,Fencing Plan 15,45,High,Strength,Fencing Strength High
+P0301,1500m Run,1500m Run Plan 1,60,High,Cardio,1500m Run Cardio High
+P0302,1500m Run,1500m Run Plan 2,45,Low,Strength,1500m Run Strength Low
+P0303,1500m Run,1500m Run Plan 3,90,Low,Strength,1500m Run Strength Low
+P0304,1500m Run,1500m Run Plan 4,30,Moderate,Flexibility,1500m Run Flexibility Moderate
+P0305,1500m Run,1500m Run Plan 5,90,Moderate,Agility,1500m Run Agility Moderate
+P0306,1500m Run,1500m Run Plan 6,30,Low,Agility,1500m Run Agility Low
+P0307,1500m Run,1500m Run Plan 7,60,High,Flexibility,1500m Run Flexibility High
+P0308,1500m Run,1500m Run Plan 8,30,High,Strength,1500m Run Strength High
+P0309,1500m Run,1500m Run Plan 9,60,High,Skill Drills,1500m Run Skill Drills High
+P0310,1500m Run,1500m Run Plan 10,45,Moderate,Cardio,1500m Run Cardio Moderate
+P0311,1500m Run,1500m Run Plan 11,90,Low,Strength,1500m Run Strength Low
+P0312,1500m Run,1500m Run Plan 12,60,Low,Cardio,1500m Run Cardio Low
+P0313,1500m Run,1500m Run Plan 13,30,Low,Agility,1500m Run Agility Low
+P0314,1500m Run,1500m Run Plan 14,90,High,Skill Drills,1500m Run Skill Drills High
+P0315,1500m Run,1500m Run Plan 15,60,Moderate,Cardio,1500m Run Cardio Moderate
+P0316,800m Run,800m Run Plan 1,75,High,Agility,800m Run Agility High
+P0317,800m Run,800m Run Plan 2,75,Moderate,Skill Drills,800m Run Skill Drills Moderate
+P0318,800m Run,800m Run Plan 3,90,Moderate,Flexibility,800m Run Flexibility Moderate
+P0319,800m Run,800m Run Plan 4,30,High,Cardio,800m Run Cardio High
+P0320,800m Run,800m Run Plan 5,75,High,Agility,800m Run Agility High
+P0321,800m Run,800m Run Plan 6,90,Moderate,Cardio,800m Run Cardio Moderate
+P0322,800m Run,800m Run Plan 7,30,Low,Skill Drills,800m Run Skill Drills Low
+P0323,800m Run,800m Run Plan 8,90,Low,Agility,800m Run Agility Low
+P0324,800m Run,800m Run Plan 9,90,Low,Strength,800m Run Strength Low
+P0325,800m Run,800m Run Plan 10,75,High,Flexibility,800m Run Flexibility High
+P0326,800m Run,800m Run Plan 11,60,Low,Skill Drills,800m Run Skill Drills Low
+P0327,800m Run,800m Run Plan 12,75,High,Flexibility,800m Run Flexibility High
+P0328,800m Run,800m Run Plan 13,30,Moderate,Agility,800m Run Agility Moderate
+P0329,800m Run,800m Run Plan 14,75,Moderate,Agility,800m Run Agility Moderate
+P0330,800m Run,800m Run Plan 15,30,Low,Agility,800m Run Agility Low
+P0331,Hockey,Hockey Plan 1,75,High,Flexibility,Hockey Flexibility High
+P0332,Hockey,Hockey Plan 2,60,High,Flexibility,Hockey Flexibility High
+P0333,Hockey,Hockey Plan 3,90,Low,Flexibility,Hockey Flexibility Low
+P0334,Hockey,Hockey Plan 4,30,Moderate,Agility,Hockey Agility Moderate
+P0335,Hockey,Hockey Plan 5,60,Low,Flexibility,Hockey Flexibility Low
+P0336,Hockey,Hockey Plan 6,90,Low,Skill Drills,Hockey Skill Drills Low
+P0337,Hockey,Hockey Plan 7,75,Moderate,Cardio,Hockey Cardio Moderate
+P0338,Hockey,Hockey Plan 8,45,High,Agility,Hockey Agility High
+P0339,Hockey,Hockey Plan 9,90,Moderate,Flexibility,Hockey Flexibility Moderate
+P0340,Hockey,Hockey Plan 10,30,Low,Agility,Hockey Agility Low
+P0341,Hockey,Hockey Plan 11,90,Low,Agility,Hockey Agility Low
+P0342,Hockey,Hockey Plan 12,75,High,Flexibility,Hockey Flexibility High
+P0343,Hockey,Hockey Plan 13,30,Low,Skill Drills,Hockey Skill Drills Low
+P0344,Hockey,Hockey Plan 14,45,High,Strength,Hockey Strength High
+P0345,Hockey,Hockey Plan 15,60,High,Cardio,Hockey Cardio High
+P0346,200m Sprint,200m Sprint Plan 1,90,Moderate,Cardio,200m Sprint Cardio Moderate
+P0347,200m Sprint,200m Sprint Plan 2,45,Low,Flexibility,200m Sprint Flexibility Low
+P0348,200m Sprint,200m Sprint Plan 3,30,High,Strength,200m Sprint Strength High
+P0349,200m Sprint,200m Sprint Plan 4,75,High,Agility,200m Sprint Agility High
+P0350,200m Sprint,200m Sprint Plan 5,90,High,Agility,200m Sprint Agility High
+P0351,200m Sprint,200m Sprint Plan 6,75,Moderate,Flexibility,200m Sprint Flexibility Moderate
+P0352,200m Sprint,200m Sprint Plan 7,45,Moderate,Skill Drills,200m Sprint Skill Drills Moderate
+P0353,200m Sprint,200m Sprint Plan 8,45,Moderate,Strength,200m Sprint Strength Moderate
+P0354,200m Sprint,200m Sprint Plan 9,90,High,Strength,200m Sprint Strength High
+P0355,200m Sprint,200m Sprint Plan 10,30,Moderate,Flexibility,200m Sprint Flexibility Moderate
+P0356,200m Sprint,200m Sprint Plan 11,60,High,Agility,200m Sprint Agility High
+P0357,200m Sprint,200m Sprint Plan 12,30,Moderate,Agility,200m Sprint Agility Moderate
+P0358,200m Sprint,200m Sprint Plan 13,90,High,Flexibility,200m Sprint Flexibility High
+P0359,200m Sprint,200m Sprint Plan 14,45,Moderate,Skill Drills,200m Sprint Skill Drills Moderate
+P0360,200m Sprint,200m Sprint Plan 15,75,Moderate,Agility,200m Sprint Agility Moderate
+P0361,Javelin Throw,Javelin Throw Plan 1,90,High,Flexibility,Javelin Throw Flexibility High
+P0362,Javelin Throw,Javelin Throw Plan 2,75,Moderate,Strength,Javelin Throw Strength Moderate
+P0363,Javelin Throw,Javelin Throw Plan 3,45,High,Flexibility,Javelin Throw Flexibility High
+P0364,Javelin Throw,Javelin Throw Plan 4,45,Moderate,Cardio,Javelin Throw Cardio Moderate
+P0365,Javelin Throw,Javelin Throw Plan 5,60,High,Flexibility,Javelin Throw Flexibility High
+P0366,Javelin Throw,Javelin Throw Plan 6,75,Moderate,Strength,Javelin Throw Strength Moderate
+P0367,Javelin Throw,Javelin Throw Plan 7,75,Low,Strength,Javelin Throw Strength Low
+P0368,Javelin Throw,Javelin Throw Plan 8,90,High,Agility,Javelin Throw Agility High
+P0369,Javelin Throw,Javelin Throw Plan 9,30,Moderate,Cardio,Javelin Throw Cardio Moderate
+P0370,Javelin Throw,Javelin Throw Plan 10,90,Moderate,Cardio,Javelin Throw Cardio Moderate
+P0371,Javelin Throw,Javelin Throw Plan 11,45,Moderate,Strength,Javelin Throw Strength Moderate
+P0372,Javelin Throw,Javelin Throw Plan 12,30,Moderate,Agility,Javelin Throw Agility Moderate
+P0373,Javelin Throw,Javelin Throw Plan 13,60,High,Flexibility,Javelin Throw Flexibility High
+P0374,Javelin Throw,Javelin Throw Plan 14,30,Moderate,Skill Drills,Javelin Throw Skill Drills Moderate
+P0375,Javelin Throw,Javelin Throw Plan 15,75,Moderate,Flexibility,Javelin Throw Flexibility Moderate
+P0376,400m Sprint,400m Sprint Plan 1,90,Low,Skill Drills,400m Sprint Skill Drills Low
+P0377,400m Sprint,400m Sprint Plan 2,30,Low,Agility,400m Sprint Agility Low
+P0378,400m Sprint,400m Sprint Plan 3,45,High,Cardio,400m Sprint Cardio High
+P0379,400m Sprint,400m Sprint Plan 4,75,Low,Cardio,400m Sprint Cardio Low
+P0380,400m Sprint,400m Sprint Plan 5,75,Low,Agility,400m Sprint Agility Low
+P0381,400m Sprint,400m Sprint Plan 6,30,Low,Agility,400m Sprint Agility Low
+P0382,400m Sprint,400m Sprint Plan 7,30,Moderate,Agility,400m Sprint Agility Moderate
+P0383,400m Sprint,400m Sprint Plan 8,60,Moderate,Strength,400m Sprint Strength Moderate
+P0384,400m Sprint,400m Sprint Plan 9,45,High,Flexibility,400m Sprint Flexibility High
+P0385,400m Sprint,400m Sprint Plan 10,90,High,Strength,400m Sprint Strength High
+P0386,400m Sprint,400m Sprint Plan 11,45,Low,Cardio,400m Sprint Cardio Low
+P0387,400m Sprint,400m Sprint Plan 12,90,Moderate,Skill Drills,400m Sprint Skill Drills Moderate
+P0388,400m Sprint,400m Sprint Plan 13,45,Moderate,Skill Drills,400m Sprint Skill Drills Moderate
+P0389,400m Sprint,400m Sprint Plan 14,45,Low,Flexibility,400m Sprint Flexibility Low
+P0390,400m Sprint,400m Sprint Plan 15,60,Moderate,Agility,400m Sprint Agility Moderate
+P0391,Cycling,Cycling Plan 1,30,Moderate,Agility,Cycling Agility Moderate
+P0392,Cycling,Cycling Plan 2,90,Low,Cardio,Cycling Cardio Low
+P0393,Cycling,Cycling Plan 3,75,Moderate,Skill Drills,Cycling Skill Drills Moderate
+P0394,Cycling,Cycling Plan 4,60,High,Flexibility,Cycling Flexibility High
+P0395,Cycling,Cycling Plan 5,60,Moderate,Agility,Cycling Agility Moderate
+P0396,Cycling,Cycling Plan 6,45,Moderate,Flexibility,Cycling Flexibility Moderate
+P0397,Cycling,Cycling Plan 7,30,Low,Flexibility,Cycling Flexibility Low
+P0398,Cycling,Cycling Plan 8,90,Moderate,Skill Drills,Cycling Skill Drills Moderate
+P0399,Cycling,Cycling Plan 9,60,High,Agility,Cycling Agility High
+P0400,Cycling,Cycling Plan 10,30,High,Flexibility,Cycling Flexibility High
+P0401,Cycling,Cycling Plan 11,60,Low,Skill Drills,Cycling Skill Drills Low
+P0402,Cycling,Cycling Plan 12,30,High,Flexibility,Cycling Flexibility High
+P0403,Cycling,Cycling Plan 13,60,Low,Skill Drills,Cycling Skill Drills Low
+P0404,Cycling,Cycling Plan 14,60,Low,Strength,Cycling Strength Low
+P0405,Cycling,Cycling Plan 15,90,Moderate,Strength,Cycling Strength Moderate
+P0406,Archery,Archery Plan 1,30,High,Cardio,Archery Cardio High
+P0407,Archery,Archery Plan 2,60,Moderate,Cardio,Archery Cardio Moderate
+P0408,Archery,Archery Plan 3,90,Moderate,Strength,Archery Strength Moderate
+P0409,Archery,Archery Plan 4,30,Moderate,Agility,Archery Agility Moderate
+P0410,Archery,Archery Plan 5,75,Low,Strength,Archery Strength Low
+P0411,Archery,Archery Plan 6,45,High,Agility,Archery Agility High
+P0412,Archery,Archery Plan 7,90,High,Agility,Archery Agility High
+P0413,Archery,Archery Plan 8,45,Moderate,Flexibility,Archery Flexibility Moderate
+P0414,Archery,Archery Plan 9,60,High,Agility,Archery Agility High
+P0415,Archery,Archery Plan 10,30,Moderate,Cardio,Archery Cardio Moderate
+P0416,Archery,Archery Plan 11,45,Low,Flexibility,Archery Flexibility Low
+P0417,Archery,Archery Plan 12,90,Moderate,Cardio,Archery Cardio Moderate
+P0418,Archery,Archery Plan 13,75,Low,Agility,Archery Agility Low
+P0419,Archery,Archery Plan 14,90,Low,Flexibility,Archery Flexibility Low
+P0420,Archery,Archery Plan 15,60,High,Agility,Archery Agility High
+P0421,Rowing,Rowing Plan 1,90,Moderate,Agility,Rowing Agility Moderate
+P0422,Rowing,Rowing Plan 2,30,High,Strength,Rowing Strength High
+P0423,Rowing,Rowing Plan 3,75,Low,Skill Drills,Rowing Skill Drills Low
+P0424,Rowing,Rowing Plan 4,90,Moderate,Skill Drills,Rowing Skill Drills Moderate
+P0425,Rowing,Rowing Plan 5,45,High,Cardio,Rowing Cardio High
+P0426,Rowing,Rowing Plan 6,75,High,Agility,Rowing Agility High
+P0427,Rowing,Rowing Plan 7,75,Low,Strength,Rowing Strength Low
+P0428,Rowing,Rowing Plan 8,30,Low,Agility,Rowing Agility Low
+P0429,Rowing,Rowing Plan 9,75,Low,Cardio,Rowing Cardio Low
+P0430,Rowing,Rowing Plan 10,45,High,Strength,Rowing Strength High
+P0431,Rowing,Rowing Plan 11,75,Moderate,Agility,Rowing Agility Moderate
+P0432,Rowing,Rowing Plan 12,90,Moderate,Skill Drills,Rowing Skill Drills Moderate
+P0433,Rowing,Rowing Plan 13,45,Moderate,Cardio,Rowing Cardio Moderate
+P0434,Rowing,Rowing Plan 14,75,High,Flexibility,Rowing Flexibility High
+P0435,Rowing,Rowing Plan 15,60,Low,Agility,Rowing Agility Low
+P0436,Golf,Golf Plan 1,45,Moderate,Flexibility,Golf Flexibility Moderate
+P0437,Golf,Golf Plan 2,45,Moderate,Cardio,Golf Cardio Moderate
+P0438,Golf,Golf Plan 3,60,High,Agility,Golf Agility High
+P0439,Golf,Golf Plan 4,30,Moderate,Agility,Golf Agility Moderate
+P0440,Golf,Golf Plan 5,45,Low,Flexibility,Golf Flexibility Low
+P0441,Golf,Golf Plan 6,30,High,Strength,Golf Strength High
+P0442,Golf,Golf Plan 7,90,Low,Cardio,Golf Cardio Low
+P0443,Golf,Golf Plan 8,60,Low,Strength,Golf Strength Low
+P0444,Golf,Golf Plan 9,90,Low,Cardio,Golf Cardio Low
+P0445,Golf,Golf Plan 10,90,Low,Skill Drills,Golf Skill Drills Low
+P0446,Golf,Golf Plan 11,45,Low,Agility,Golf Agility Low
+P0447,Golf,Golf Plan 12,45,High,Cardio,Golf Cardio High
+P0448,Golf,Golf Plan 13,60,Low,Strength,Golf Strength Low
+P0449,Golf,Golf Plan 14,90,Moderate,Strength,Golf Strength Moderate
+P0450,Golf,Golf Plan 15,30,High,Cardio,Golf Cardio High
+P0451,Volleyball,Volleyball Plan 1,45,Low,Agility,Volleyball Agility Low
+P0452,Volleyball,Volleyball Plan 2,45,High,Agility,Volleyball Agility High
+P0453,Volleyball,Volleyball Plan 3,30,Low,Agility,Volleyball Agility Low
+P0454,Volleyball,Volleyball Plan 4,30,Low,Flexibility,Volleyball Flexibility Low
+P0455,Volleyball,Volleyball Plan 5,90,Low,Cardio,Volleyball Cardio Low
+P0456,Volleyball,Volleyball Plan 6,75,Moderate,Agility,Volleyball Agility Moderate
+P0457,Volleyball,Volleyball Plan 7,90,High,Cardio,Volleyball Cardio High
+P0458,Volleyball,Volleyball Plan 8,75,High,Strength,Volleyball Strength High
+P0459,Volleyball,Volleyball Plan 9,90,Low,Skill Drills,Volleyball Skill Drills Low
+P0460,Volleyball,Volleyball Plan 10,60,Moderate,Cardio,Volleyball Cardio Moderate
+P0461,Volleyball,Volleyball Plan 11,30,Moderate,Flexibility,Volleyball Flexibility Moderate
+P0462,Volleyball,Volleyball Plan 12,75,High,Cardio,Volleyball Cardio High
+P0463,Volleyball,Volleyball Plan 13,75,High,Flexibility,Volleyball Flexibility High
+P0464,Volleyball,Volleyball Plan 14,30,Low,Agility,Volleyball Agility Low
+P0465,Volleyball,Volleyball Plan 15,90,Low,Cardio,Volleyball Cardio Low
+P0466,High Jump,High Jump Plan 1,45,Moderate,Skill Drills,High Jump Skill Drills Moderate
+P0467,High Jump,High Jump Plan 2,90,High,Agility,High Jump Agility High
+P0468,High Jump,High Jump Plan 3,75,High,Skill Drills,High Jump Skill Drills High
+P0469,High Jump,High Jump Plan 4,60,Moderate,Skill Drills,High Jump Skill Drills Moderate
+P0470,High Jump,High Jump Plan 5,90,Moderate,Cardio,High Jump Cardio Moderate
+P0471,High Jump,High Jump Plan 6,30,High,Skill Drills,High Jump Skill Drills High
+P0472,High Jump,High Jump Plan 7,45,Moderate,Flexibility,High Jump Flexibility Moderate
+P0473,High Jump,High Jump Plan 8,45,Moderate,Agility,High Jump Agility Moderate
+P0474,High Jump,High Jump Plan 9,75,Moderate,Flexibility,High Jump Flexibility Moderate
+P0475,High Jump,High Jump Plan 10,30,Moderate,Flexibility,High Jump Flexibility Moderate
+P0476,High Jump,High Jump Plan 11,60,High,Agility,High Jump Agility High
+P0477,High Jump,High Jump Plan 12,60,Low,Flexibility,High Jump Flexibility Low
+P0478,High Jump,High Jump Plan 13,30,Low,Cardio,High Jump Cardio Low
+P0479,High Jump,High Jump Plan 14,30,Moderate,Cardio,High Jump Cardio Moderate
+P0480,High Jump,High Jump Plan 15,60,Low,Skill Drills,High Jump Skill Drills Low
+P0481,Karate,Karate Plan 1,30,High,Skill Drills,Karate Skill Drills High
+P0482,Karate,Karate Plan 2,90,Moderate,Cardio,Karate Cardio Moderate
+P0483,Karate,Karate Plan 3,75,Moderate,Flexibility,Karate Flexibility Moderate
+P0484,Karate,Karate Plan 4,30,Moderate,Skill Drills,Karate Skill Drills Moderate
+P0485,Karate,Karate Plan 5,60,Moderate,Cardio,Karate Cardio Moderate
+P0486,Karate,Karate Plan 6,90,High,Strength,Karate Strength High
+P0487,Karate,Karate Plan 7,45,High,Flexibility,Karate Flexibility High
+P0488,Karate,Karate Plan 8,45,Low,Agility,Karate Agility Low
+P0489,Karate,Karate Plan 9,90,Moderate,Cardio,Karate Cardio Moderate
+P0490,Karate,Karate Plan 10,60,High,Strength,Karate Strength High
+P0491,Karate,Karate Plan 11,75,High,Skill Drills,Karate Skill Drills High
+P0492,Karate,Karate Plan 12,90,High,Skill Drills,Karate Skill Drills High
+P0493,Karate,Karate Plan 13,30,High,Agility,Karate Agility High
+P0494,Karate,Karate Plan 14,30,Low,Agility,Karate Agility Low
+P0495,Karate,Karate Plan 15,60,Moderate,Agility,Karate Agility Moderate
+P0496,Hammer Throw,Hammer Throw Plan 1,30,Low,Strength,Hammer Throw Strength Low
+P0497,Hammer Throw,Hammer Throw Plan 2,90,High,Flexibility,Hammer Throw Flexibility High
+P0498,Hammer Throw,Hammer Throw Plan 3,30,Low,Cardio,Hammer Throw Cardio Low
+P0499,Hammer Throw,Hammer Throw Plan 4,30,High,Skill Drills,Hammer Throw Skill Drills High
+P0500,Hammer Throw,Hammer Throw Plan 5,45,Moderate,Flexibility,Hammer Throw Flexibility Moderate
+P0501,Hammer Throw,Hammer Throw Plan 6,75,Moderate,Strength,Hammer Throw Strength Moderate
+P0502,Hammer Throw,Hammer Throw Plan 7,60,Moderate,Agility,Hammer Throw Agility Moderate
+P0503,Hammer Throw,Hammer Throw Plan 8,90,High,Cardio,Hammer Throw Cardio High
+P0504,Hammer Throw,Hammer Throw Plan 9,30,Low,Strength,Hammer Throw Strength Low
+P0505,Hammer Throw,Hammer Throw Plan 10,90,Low,Cardio,Hammer Throw Cardio Low
+P0506,Hammer Throw,Hammer Throw Plan 11,60,Moderate,Flexibility,Hammer Throw Flexibility Moderate
+P0507,Hammer Throw,Hammer Throw Plan 12,75,High,Flexibility,Hammer Throw Flexibility High
+P0508,Hammer Throw,Hammer Throw Plan 13,75,Moderate,Strength,Hammer Throw Strength Moderate
+P0509,Hammer Throw,Hammer Throw Plan 14,90,Low,Agility,Hammer Throw Agility Low
+P0510,Hammer Throw,Hammer Throw Plan 15,75,Low,Agility,Hammer Throw Agility Low
+P0511,Shot Put,Shot Put Plan 1,90,Moderate,Skill Drills,Shot Put Skill Drills Moderate
+P0512,Shot Put,Shot Put Plan 2,60,Low,Strength,Shot Put Strength Low
+P0513,Shot Put,Shot Put Plan 3,75,High,Cardio,Shot Put Cardio High
+P0514,Shot Put,Shot Put Plan 4,30,Low,Agility,Shot Put Agility Low
+P0515,Shot Put,Shot Put Plan 5,45,Low,Agility,Shot Put Agility Low
+P0516,Shot Put,Shot Put Plan 6,60,Moderate,Cardio,Shot Put Cardio Moderate
+P0517,Shot Put,Shot Put Plan 7,30,Moderate,Flexibility,Shot Put Flexibility Moderate
+P0518,Shot Put,Shot Put Plan 8,45,Low,Flexibility,Shot Put Flexibility Low
+P0519,Shot Put,Shot Put Plan 9,90,High,Strength,Shot Put Strength High
+P0520,Shot Put,Shot Put Plan 10,90,High,Agility,Shot Put Agility High
+P0521,Shot Put,Shot Put Plan 11,30,Moderate,Cardio,Shot Put Cardio Moderate
+P0522,Shot Put,Shot Put Plan 12,75,Low,Flexibility,Shot Put Flexibility Low
+P0523,Shot Put,Shot Put Plan 13,30,Moderate,Skill Drills,Shot Put Skill Drills Moderate
+P0524,Shot Put,Shot Put Plan 14,75,High,Flexibility,Shot Put Flexibility High
+P0525,Shot Put,Shot Put Plan 15,75,Moderate,Cardio,Shot Put Cardio Moderate
+P0526,Triple Jump,Triple Jump Plan 1,75,Low,Agility,Triple Jump Agility Low
+P0527,Triple Jump,Triple Jump Plan 2,45,High,Flexibility,Triple Jump Flexibility High
+P0528,Triple Jump,Triple Jump Plan 3,60,Low,Flexibility,Triple Jump Flexibility Low
+P0529,Triple Jump,Triple Jump Plan 4,30,Low,Flexibility,Triple Jump Flexibility Low
+P0530,Triple Jump,Triple Jump Plan 5,90,Moderate,Skill Drills,Triple Jump Skill Drills Moderate
+P0531,Triple Jump,Triple Jump Plan 6,30,Moderate,Agility,Triple Jump Agility Moderate
+P0532,Triple Jump,Triple Jump Plan 7,60,Low,Agility,Triple Jump Agility Low
+P0533,Triple Jump,Triple Jump Plan 8,45,Low,Skill Drills,Triple Jump Skill Drills Low
+P0534,Triple Jump,Triple Jump Plan 9,30,High,Skill Drills,Triple Jump Skill Drills High
+P0535,Triple Jump,Triple Jump Plan 10,45,Moderate,Agility,Triple Jump Agility Moderate
+P0536,Triple Jump,Triple Jump Plan 11,45,Low,Cardio,Triple Jump Cardio Low
+P0537,Triple Jump,Triple Jump Plan 12,45,Moderate,Strength,Triple Jump Strength Moderate
+P0538,Triple Jump,Triple Jump Plan 13,45,High,Strength,Triple Jump Strength High
+P0539,Triple Jump,Triple Jump Plan 14,30,Low,Flexibility,Triple Jump Flexibility Low
+P0540,Triple Jump,Triple Jump Plan 15,75,High,Skill Drills,Triple Jump Skill Drills High
+P0541,Weightlifting,Weightlifting Plan 1,75,High,Skill Drills,Weightlifting Skill Drills High
+P0542,Weightlifting,Weightlifting Plan 2,90,Moderate,Agility,Weightlifting Agility Moderate
+P0543,Weightlifting,Weightlifting Plan 3,45,Moderate,Cardio,Weightlifting Cardio Moderate
+P0544,Weightlifting,Weightlifting Plan 4,75,Moderate,Agility,Weightlifting Agility Moderate
+P0545,Weightlifting,Weightlifting Plan 5,60,High,Cardio,Weightlifting Cardio High
+P0546,Weightlifting,Weightlifting Plan 6,60,High,Cardio,Weightlifting Cardio High
+P0547,Weightlifting,Weightlifting Plan 7,60,Moderate,Flexibility,Weightlifting Flexibility Moderate
+P0548,Weightlifting,Weightlifting Plan 8,30,Low,Agility,Weightlifting Agility Low
+P0549,Weightlifting,Weightlifting Plan 9,60,Low,Cardio,Weightlifting Cardio Low
+P0550,Weightlifting,Weightlifting Plan 10,90,High,Skill Drills,Weightlifting Skill Drills High
+P0551,Weightlifting,Weightlifting Plan 11,75,Moderate,Skill Drills,Weightlifting Skill Drills Moderate
+P0552,Weightlifting,Weightlifting Plan 12,90,High,Cardio,Weightlifting Cardio High
+P0553,Weightlifting,Weightlifting Plan 13,75,High,Strength,Weightlifting Strength High
+P0554,Weightlifting,Weightlifting Plan 14,60,High,Flexibility,Weightlifting Flexibility High
+P0555,Weightlifting,Weightlifting Plan 15,90,Low,Cardio,Weightlifting Cardio Low
